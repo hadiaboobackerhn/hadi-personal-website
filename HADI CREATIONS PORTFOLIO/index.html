@@ -7,56 +7,81 @@
   <meta name="description" content="Personal website of Hadi Aboobacker H N — community initiatives, local activities, and creative interests." />
   <meta name="keywords" content="Hadi Aboobacker, Hadi Aboobacker H N, Hadi Creations, Kasaragod, Kerala, Graphic Design, Malayalam Typography, Poster Design, Social Media Management, Mobile Photography, Video Editing" />
   <meta name="author" content="Hadi Aboobacker H N" />
-  <meta name="robots" content="index, follow" />
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
+  <meta name="googlebot" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
   <link rel="canonical" href="https://hadiaboobacker.com/" />
   <meta name="theme-color" content="#5c3a21" />
+  <link rel="manifest" href="site.webmanifest" />
 
   <!-- Open Graph / Social Sharing -->
   <meta property="og:type" content="profile" />
   <meta property="og:site_name" content="Hadi Aboobacker" />
   <meta property="og:title" content="Hadi Aboobacker — Personal Website" />
-  <meta property="og:description" content="Community initiatives, local activities, graphic design, social media, mobile photography, and digital projects by Hadi Aboobacker H N." />
+  <meta property="og:description" content="Personal website of Hadi Aboobacker H N — community initiatives, local activities, and creative interests." />
   <meta property="og:url" content="https://hadiaboobacker.com/" />
+  <meta property="og:image" content="https://hadiaboobacker.com/assets/og-cover.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Hadi Aboobacker — Personal Website" />
   <meta property="og:locale" content="en_IN" />
 
   <!-- Twitter / X Card -->
-  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:site" content="@hadiaboobacker_" />
+  <meta name="twitter:creator" content="@hadiaboobacker_" />
   <meta name="twitter:title" content="Hadi Aboobacker — Personal Website" />
   <meta name="twitter:description" content="Personal website of Hadi Aboobacker H N — community initiatives, local activities, and creative interests." />
+  <meta name="twitter:image" content="https://hadiaboobacker.com/assets/og-cover.png" />
 
-  <!-- Structured Data (Schema.org Person) -->
+  <!-- Structured Data (Schema.org WebSite + Person) -->
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
-    "@type": "Person",
-    "name": "Hadi Aboobacker H N",
-    "alternateName": ["Hadi Aboobacker", "Hadi Creations"],
-    "url": "https://hadiaboobacker.com/",
-    "address": {
-      "@type": "PostalAddress",
-      "addressLocality": "Kasaragod",
-      "addressRegion": "Kerala",
-      "addressCountry": "IN"
-    },
-    "sameAs": [
-      "https://www.instagram.com/hadiaboobacker_/",
-      "https://www.instagram.com/hadi.creations_/",
-      "https://www.facebook.com/hadiaboobackerofficial",
-      "https://www.threads.com/@hadiaboobacker_",
-      "https://x.com/hadiaboobacker_"
-    ],
-    "knowsAbout": [
-      "Graphic Design",
-      "Malayalam Typography",
-      "Poster Design",
-      "Social Media Management",
-      "Mobile Video Editing",
-      "Mobile Photography",
-      "Web Design"
+    "@graph": [
+      {
+        "@type": "WebSite",
+        "@id": "https://hadiaboobacker.com/#website",
+        "url": "https://hadiaboobacker.com/",
+        "name": "Hadi Aboobacker",
+        "alternateName": ["Hadi Aboobacker H N", "Hadi Creations"],
+        "inLanguage": "en-IN",
+        "publisher": { "@id": "https://hadiaboobacker.com/#person" }
+      },
+      {
+        "@type": "Person",
+        "@id": "https://hadiaboobacker.com/#person",
+        "name": "Hadi Aboobacker H N",
+        "alternateName": ["Hadi Aboobacker", "Hadi Creations"],
+        "url": "https://hadiaboobacker.com/",
+        "image": "https://hadiaboobacker.com/assets/og-cover.png",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Kasaragod",
+          "addressRegion": "Kerala",
+          "addressCountry": "IN"
+        },
+        "sameAs": [
+          "https://www.instagram.com/hadiaboobacker_/",
+          "https://www.instagram.com/hadi.creations_/",
+          "https://www.threads.com/@hadiaboobacker_",
+          "https://x.com/hadiaboobacker_",
+          "https://www.facebook.com/hadiaboobackerofficial"
+        ],
+        "knowsAbout": [
+          "Graphic Design",
+          "Malayalam Typography",
+          "Poster Design",
+          "Social Media Management",
+          "Mobile Video Editing",
+          "Mobile Photography",
+          "Web Design"
+        ]
+      }
     ]
   }
   </script>
-  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%235c3a21'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' font-family='Georgia,serif' font-size='28' font-weight='700' fill='%23ffffff'%3EHA%3C/text%3E%3C/svg%3E" />
+  <link rel="icon" type="image/png" sizes="192x192" href="assets/icon-192.png" />
+  <link rel="apple-touch-icon" sizes="192x192" href="assets/icon-192.png" />
 
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -93,10 +118,13 @@
         <a href="works.html" class="nav-works">Works</a>
       </nav>
 
-      <button class="menu-btn" id="menuBtn" type="button" aria-label="Toggle menu" aria-expanded="false" aria-controls="mobileNav">
-        <span></span>
-        <span></span>
-      </button>
+      <div class="header-actions">
+        <a href="works.html" class="mobile-header-works">Works</a>
+        <button class="menu-btn" id="menuBtn" type="button" aria-label="Toggle menu" aria-expanded="false" aria-controls="mobileNav">
+          <span></span>
+          <span></span>
+        </button>
+      </div>
     </div>
   </header>
 
@@ -105,7 +133,7 @@
     <a href="index.html">Home</a>
     <a href="#about">About</a>
     <a href="#social">Social</a>
-    <a href="works.html">Works <span>39+</span></a>
+    <a href="works.html" class="mnav-works">Works <span>25+</span></a>
   </div>
 
   <main>
@@ -145,8 +173,8 @@
             <p class="about-plain-copy">
               I&apos;m Hadi Aboobacker H N. I spend a lot of my time involved in local community initiatives and everyday activities — sharing ideas, helping out, and staying connected with people around me.
             </p>
-            <p class="about-footnote">
-              Web Page Designing: State Sasthrolsavam 2026 (2nd Place, A Grade) · Kasaragod District (1st Place, A Grade) · Kumbla Sub-District (3× 1st Place)
+            <p class="about-plain-copy">
+              I also do a bit of graphic design and simple web pages for things that come up around me.
             </p>
           </div>
         </div>
@@ -197,6 +225,15 @@
             </a>
           </div>
         </div>
+      </div>
+    </section>
+    <!-- ==================== MOBILE-ONLY HIGHLIGHTED WORKS CTA ==================== -->
+    <section class="mobile-works-cta" aria-label="Explore my works">
+      <div class="wrap">
+        <a href="works.html" class="mobile-works-btn">
+          <span>My Works</span>
+          <span class="mw-arrow" aria-hidden="true">→</span>
+        </a>
       </div>
     </section>
   </main>

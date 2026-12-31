@@ -112,17 +112,6 @@ const POSTS = [
     desc: 'Daylight architectural illustration of the masjid paired with clean hand-lettered Malayalam calligraphy for the annual spiritual gathering.',
   },
   {
-    id: 11,
-    file: 'assets/posts/post-11.webp',
-    title: 'Jalaliyya Ratheeb — Night Edition',
-    category: 'events',
-    type: 'Carousel',
-    date: 'May 15, 2026',
-    origSize: '2953 × 3780',
-    url: 'https://www.instagram.com/hadi.creations_/p/DYXDH3bj4aW/',
-    desc: 'Warm glowing nocturnal companion poster for Nadubail Masjid’s Jalaliyya Ratheeb, pairing golden headline glow with dramatic lighting.',
-  },
-  {
     id: 12,
     file: 'assets/posts/post-12.webp',
     title: 'Personal Training — JaabieFit',
@@ -232,84 +221,7 @@ const POSTS = [
     url: 'https://www.instagram.com/hadi.creations_/p/DYXAPYvjzNE/',
     desc: 'Iconic deep-red and pure-white portrait poster echoing the bold simplicity and punch of classic editorial print.',
   },
-  // Additional uploaded & Photoshop archive works (Ward 17 / LDF Enmakaje 2025)
-  {
-    id: 25,
-    file: 'assets/posts/post-25.webp',
-    title: 'Enmakaje LDF Typography Mark',
-    category: 'campaigns',
-    type: 'Badge / Mark',
-    date: '2025',
-    origSize: '1024 × 1024',
-    url: '',
-    desc: 'Custom rounded Malayalam wordmark and emblem designed in bold white on solid crimson for Enmakaje campaign branding.',
-  },
-  {
-    id: 26,
-    file: 'assets/posts/post-26.webp',
-    title: 'Victory Written by Struggle',
-    category: 'campaigns',
-    type: 'Poster',
-    date: 'Dec 2025',
-    origSize: '768 × 1024',
-    url: '',
-    desc: 'On-ground victory rally poster combining live march photography with bold geometric crimson Malayalam display lettering.',
-  },
-  {
-    id: 27,
-    file: 'assets/posts/post-27.webp',
-    title: 'Kerala LDF Wide Banner',
-    category: 'campaigns',
-    type: 'Banner',
-    date: '2025',
-    origSize: '1024 × 389',
-    url: '',
-    desc: 'Horizontal cover banner pairing crisp white Malayalam headline type with a stylized Kerala map ribbon motif.',
-  },
-  {
-    id: 28,
-    file: 'assets/posts/post-28.webp',
-    title: 'Maniyampara Ward 16 Nomination',
-    category: 'campaigns',
-    type: 'Poster',
-    date: '2025',
-    origSize: '853 × 1024',
-    url: '',
-    desc: 'Cool sky-blue and deep-navy Malayalam campaign announcement poster with subtle watermark background typography.',
-  },
-  {
-    id: 29,
-    file: 'assets/posts/post-29.webp',
-    title: 'WhatsApp Channel Promo',
-    category: 'campaigns',
-    type: 'Social Graphic',
-    date: '2025',
-    origSize: '1024 × 1024',
-    url: '',
-    desc: 'Clean social promo graphic pairing a tilted smartphone mockup, floating icon depth, and a scannable QR card.',
-  },
-  {
-    id: 32,
-    file: 'assets/posts/post-32.webp',
-    title: 'Vikasanam Thudarum — Cobalt',
-    category: 'campaigns',
-    type: 'Print Poster',
-    date: '2025',
-    origSize: '5906 × 7795',
-    url: '',
-    desc: 'Electric blue duotone campaign poster accented with bold yellow Malayalam lettering and layered background name text.',
-  },
-  {
-    id: 33,
-    file: 'assets/posts/post-33.webp',
-    title: 'Thank You Poster (Bilingual Set)',
-    category: 'campaigns',
-    type: 'Bilingual Series',
-    date: 'Dec 2025',
-    origSize: '5906 × 5906',
-    url: '',
-    desc: 'Warm golden square gratitude poster featuring layered Malayalam display lettering paired with English subtext. Also adapted in Kannada.',
-  },
+  // Selected additional highlights (beyond Instagram)
   {
     id: 37,
     file: 'assets/posts/post-37.webp',
@@ -355,18 +267,6 @@ const POSTS = [
     url: '',
     desc: 'Warm sunlit composite blending symmetrical stairwell framing, a packed crowd backdrop, and bold white Malayalam display typography.',
   },
-  // Additional uploaded posters + Noorul Huda Madrasa Bedrampalla (2024–2026)
-  {
-    id: 48,
-    file: 'assets/posts/post-48.webp',
-    title: 'Balasangham Kumbla Membership Launch',
-    category: 'campaigns',
-    type: 'Event Poster',
-    date: '2026',
-    origSize: '800 × 1024',
-    url: '',
-    desc: 'Deep maroon editorial event-recap poster pairing bold yellow Malayalam typography, pull-quote, and framed group photography.',
-  },
   {
     id: 49,
     file: 'assets/posts/post-49.webp',
@@ -379,39 +279,6 @@ const POSTS = [
     desc: 'Clean blue-and-white architectural illustration poster announcing Nadubail Masjid’s Noore Hira Meelad Fest 2025.',
   },
   {
-    id: 51,
-    file: 'assets/posts/post-51.webp',
-    title: 'Reehul Madeena 2026 — Day 2 Schedule',
-    category: 'events',
-    type: 'Event Poster',
-    date: 'Aug 2026',
-    origSize: '2835 × 3780',
-    url: '',
-    desc: 'Vibrant crimson and emerald green program schedule poster pairing bold display lettering with green dome artwork.',
-  },
-  {
-    id: 54,
-    file: 'assets/posts/post-54.webp',
-    title: 'Reehul Madeena — Live Updates Promo',
-    category: 'events',
-    type: 'Social Mockup',
-    date: 'Aug 2026',
-    origSize: '5906 × 6732',
-    url: '',
-    desc: 'Purple smartphone-mockup promo card featuring QR scan code and bold vertical type directing guests to live fest scores.',
-  },
-  {
-    id: 55,
-    file: 'assets/posts/post-55.webp',
-    title: 'Reehul Madeena 2026 — Final Result',
-    category: 'sports',
-    type: 'Scoreboard',
-    date: 'Aug 2026',
-    origSize: '5906 × 5906',
-    url: '',
-    desc: 'Rich burgundy-and-gold final tally board showing Vaadi Raihan (345) and Vaadi Furqan (300) standings.',
-  },
-  {
     id: 56,
     file: 'assets/posts/post-56.webp',
     title: 'Team Vaadi Raihan — Winners 2026',
@@ -422,42 +289,12 @@ const POSTS = [
     url: '',
     desc: 'Depth-layered widescreen victory banner with oversized white headline tucked cleanly behind the winning squad. Part of a 2024–2026 fest series.',
   },
-  {
-    id: 57,
-    file: 'assets/posts/post-57.webp',
-    title: 'Light Upon Light 2025 — Live Thumbnail',
-    category: 'events',
-    type: 'YouTube Thumbnail',
-    date: 'Sep 2025',
-    origSize: '1280 × 720',
-    url: '',
-    desc: 'Warm golden lantern livestream thumbnail designed for the 2025 Light Upon Light Meelad Fest broadcast.',
-  },
-  {
-    id: 59,
-    file: 'assets/posts/post-59.webp',
-    title: 'Noorun Ala Noor 2024 — Kalaprathibha',
-    category: 'sports',
-    type: 'Highlight Card',
-    date: 'Sep 2024',
-    origSize: '2953 × 2953',
-    url: '',
-    desc: 'Golden-ochre split highlight poster celebrating both Kalaprathibha and Kalathilakam winners at the 2024 fest.',
-  },
 ];
 
-// NHC Service Centre CSC Perla — AI Video Ads (created with Claude)
+// NHC Service Centre CSC Perla — Selected AI Video Ads (created with Claude)
 const VIDEOS = [
   {
     id: 1,
-    file: 'assets/videos/nhc-ad-01.mp4',
-    poster: 'assets/videos/vid-01.webp',
-    title: 'All In One Place — NHC Ad',
-    duration: '0:48',
-    desc: 'Animated Malayalam story showing how citizens can access multiple government e-services in one stop at NHC Service Centre CSC Perla.',
-  },
-  {
-    id: 2,
     file: 'assets/videos/nhc-ad-02.mp4',
     poster: 'assets/videos/vid-02.webp',
     title: 'Gold Shop PAN Story Ad',
@@ -465,23 +302,7 @@ const VIDEOS = [
     desc: 'Short narrative ad walking through a family wedding gold purchase and quick PAN card assistance through NHC Perla.',
   },
   {
-    id: 3,
-    file: 'assets/videos/nhc-ad-03.mp4',
-    poster: 'assets/videos/vid-03.webp',
-    title: 'Local Body Services Ad',
-    duration: '0:45',
-    desc: 'Light-hearted neighbourhood story highlighting everyday local body and panchayath online services available at the centre.',
-  },
-  {
-    id: 4,
-    file: 'assets/videos/nhc-ad-04.mp4',
-    poster: 'assets/videos/vid-04.webp',
-    title: 'New PAN Card — Breaking News',
-    duration: '0:35',
-    desc: 'Playful TV breaking-news parody announcing fast PAN card services for residents in Perla.',
-  },
-  {
-    id: 5,
+    id: 2,
     file: 'assets/videos/nhc-ad-05.mp4',
     poster: 'assets/videos/vid-05.webp',
     title: 'Police Online Services Ad',
@@ -489,7 +310,7 @@ const VIDEOS = [
     desc: 'Festival-committee storyline explaining online police clearance and event permission filings done easily at CSC Perla.',
   },
   {
-    id: 6,
+    id: 3,
     file: 'assets/videos/nhc-ad-06.mp4',
     poster: 'assets/videos/vid-06.webp',
     title: 'Sharadachechi — Pink Ration Card',
@@ -497,7 +318,7 @@ const VIDEOS = [
     desc: 'Relatable household story reel informing residents about pink ration card updates and eligibility services.',
   },
   {
-    id: 7,
+    id: 4,
     file: 'assets/videos/nhc-ad-07.mp4',
     poster: 'assets/videos/vid-07.webp',
     title: 'Water Authority BPL Ad',
@@ -734,16 +555,7 @@ function renderVideos() {
         <span>AI Video · Click to play</span>
       </div>
     </button>
-  `).join('') + `
-    <a href="https://nhcperla.online" target="_blank" rel="noopener noreferrer" class="video-card video-card-cta">
-      <div class="video-cta-inner">
-        <span class="mono">SERIES HOME</span>
-        <h3>NHC Service Centre CSC Perla</h3>
-        <p>Visit the live portal paired with these 7 Malayalam AI ad reels.</p>
-        <span class="mono video-cta-link">Visit nhcperla.online ↗</span>
-      </div>
-    </a>
-  `;
+  `).join('');
 }
 
 function openVideoModal(idx) {
@@ -754,6 +566,100 @@ function openVideoModal(idx) {
   document.body.classList.add('no-scroll');
 }
 
+const reelShell = document.getElementById('reelShell');
+const reelTap = document.getElementById('reelTap');
+const reelPlayBtn = document.getElementById('reelPlayBtn');
+const reelMuteBtn = document.getElementById('reelMuteBtn');
+const reelFsBtn = document.getElementById('reelFsBtn');
+const reelScrub = document.getElementById('reelScrub');
+const reelFill = document.getElementById('reelFill');
+const reelTime = document.getElementById('reelTime');
+
+function fmtTime(sec) {
+  if (!Number.isFinite(sec) || sec < 0) return '0:00';
+  const m = Math.floor(sec / 60);
+  const s = Math.floor(sec % 60);
+  return `${m}:${String(s).padStart(2, '0')}`;
+}
+
+function syncReelUI() {
+  if (!vmPlayer || !reelShell) return;
+  const playing = !vmPlayer.paused && !vmPlayer.ended;
+  reelShell.classList.toggle('is-playing', playing);
+  reelShell.classList.toggle('is-paused', !playing);
+  reelShell.classList.toggle('is-muted', vmPlayer.muted || vmPlayer.volume === 0);
+  const dur = vmPlayer.duration || 0;
+  const cur = vmPlayer.currentTime || 0;
+  const pct = dur > 0 ? Math.min(100, (cur / dur) * 100) : 0;
+  if (reelFill) reelFill.style.width = `${pct.toFixed(2)}%`;
+  if (reelScrub) reelScrub.setAttribute('aria-valuenow', Math.round(pct));
+  if (reelTime) reelTime.textContent = `${fmtTime(cur)} / ${fmtTime(dur)}`;
+}
+
+function toggleReelPlay() {
+  if (!vmPlayer) return;
+  if (vmPlayer.paused || vmPlayer.ended) {
+    vmPlayer.play().catch(() => {});
+  } else {
+    vmPlayer.pause();
+  }
+}
+
+function seekFromPointer(clientX) {
+  if (!vmPlayer || !reelScrub || !vmPlayer.duration) return;
+  const rect = reelScrub.getBoundingClientRect();
+  const pct = Math.max(0, Math.min(1, (clientX - rect.left) / Math.max(1, rect.width)));
+  vmPlayer.currentTime = pct * vmPlayer.duration;
+  syncReelUI();
+}
+
+if (vmPlayer && reelShell) {
+  vmPlayer.addEventListener('play', syncReelUI);
+  vmPlayer.addEventListener('pause', syncReelUI);
+  vmPlayer.addEventListener('ended', syncReelUI);
+  vmPlayer.addEventListener('timeupdate', syncReelUI);
+  vmPlayer.addEventListener('loadedmetadata', syncReelUI);
+  vmPlayer.addEventListener('volumechange', syncReelUI);
+
+  if (reelTap) reelTap.addEventListener('click', toggleReelPlay);
+  if (reelPlayBtn) reelPlayBtn.addEventListener('click', toggleReelPlay);
+  if (reelMuteBtn) {
+    reelMuteBtn.addEventListener('click', () => {
+      vmPlayer.muted = !vmPlayer.muted;
+      syncReelUI();
+    });
+  }
+  if (reelFsBtn) {
+    reelFsBtn.addEventListener('click', () => {
+      if (document.fullscreenElement) {
+        document.exitFullscreen().catch(() => {});
+      } else if (reelShell.requestFullscreen) {
+        reelShell.requestFullscreen().catch(() => {});
+      } else if (vmPlayer.webkitEnterFullscreen) {
+        vmPlayer.webkitEnterFullscreen();
+      }
+    });
+  }
+  if (reelScrub) {
+    let scrubbing = false;
+    reelScrub.addEventListener('pointerdown', (e) => {
+      scrubbing = true;
+      reelScrub.classList.add('dragging');
+      reelScrub.setPointerCapture(e.pointerId);
+      seekFromPointer(e.clientX);
+    });
+    reelScrub.addEventListener('pointermove', (e) => {
+      if (scrubbing) seekFromPointer(e.clientX);
+    });
+    const endScrub = () => {
+      scrubbing = false;
+      reelScrub.classList.remove('dragging');
+    };
+    reelScrub.addEventListener('pointerup', endScrub);
+    reelScrub.addEventListener('pointercancel', endScrub);
+  }
+}
+
 function updateVideoModal() {
   const v = VIDEOS[currentVideoIdx];
   document.getElementById('vmCounter').textContent = `${pad2(currentVideoIdx + 1)} / ${pad2(VIDEOS.length)}`;
@@ -762,7 +668,10 @@ function updateVideoModal() {
   document.getElementById('vmDuration').textContent = v.duration;
   vmPlayer.poster = v.poster;
   vmPlayer.src = v.file;
-  vmPlayer.play().catch(() => {});
+  if (reelFill) reelFill.style.width = '0%';
+  if (reelTime) reelTime.textContent = `0:00 / ${v.duration}`;
+  syncReelUI();
+  vmPlayer.play().catch(() => syncReelUI());
 }
 
 function closeVideoModal() {
@@ -813,6 +722,14 @@ document.addEventListener('keydown', (e) => {
     if (e.key === 'Escape') closeVideoModal();
     if (e.key === 'ArrowLeft') stepVideoModal(-1);
     if (e.key === 'ArrowRight') stepVideoModal(1);
+    if (e.key === ' ' || e.code === 'Space') {
+      e.preventDefault();
+      toggleReelPlay();
+    }
+    if (e.key === 'm' || e.key === 'M') {
+      vmPlayer.muted = !vmPlayer.muted;
+      syncReelUI();
+    }
     return;
   }
   if (!lightbox || !lightbox.classList.contains('open')) return;
@@ -975,8 +892,9 @@ function renderScrollFrame(y) {
       titleLayer.style.opacity = fadeOut.toFixed(3);
       titleLayer.style.transform = `translate3d(0, ${(-ease * 48).toFixed(1)}px, 0) scale(${lerp(1, 1.28, ease).toFixed(3)})`;
     }
-    if (ptL) ptL.style.transform = `translate3d(${(-ease * 135).toFixed(1)}px, 0, 0)`;
-    if (ptR) ptR.style.transform = `translate3d(${(ease * 135).toFixed(1)}px, 0, 0)`;
+    const splitPx = window.innerWidth <= 820 ? 42 : 135;
+    if (ptL) ptL.style.transform = `translate3d(${(-ease * splitPx).toFixed(1)}px, 0, 0)`;
+    if (ptR) ptR.style.transform = `translate3d(${(ease * splitPx).toFixed(1)}px, 0, 0)`;
     if (actions) actions.style.transform = `translate3d(0, ${(ease * 22).toFixed(1)}px, 0)`;
     if (cue) cue.style.opacity = (1 - smoothstep(0, 0.25, p)).toFixed(3);
 
@@ -994,69 +912,98 @@ function renderScrollFrame(y) {
     }
   }
 
-  // --- HOME CHAPTER 3: Smooth Pinned Social Arc-to-Row Fan-In ---
-  if (pinHomeSocial && window.innerWidth > 820) {
-    const p = getPinProgress(pinHomeSocial);
+  // --- HOME CHAPTER 3: Smooth Pinned Social Arc-to-Row (desktop) + Clean Slide-In (mobile) ---
+  if (pinHomeSocial) {
     const sHalo = pinHomeSocial.querySelector('.social-halo');
-    if (sHalo) {
-      sHalo.style.transform = `scale(${lerp(0.75, 1.38, smoothstep(0, 0.85, p)).toFixed(3)})`;
-      sHalo.style.opacity = lerp(0.35, 0.95, smoothstep(0, 0.65, p)).toFixed(3);
-    }
-    if (socialHeadEl) {
-      const hIn = smoothstep(0.0, 0.34, p);
-      socialHeadEl.style.opacity = lerp(0.85, 1, hIn).toFixed(3);
-      socialHeadEl.style.transform = `translate3d(0, ${lerp(34, 0, hIn).toFixed(1)}px, 0) scale(${lerp(1.13, 1, hIn).toFixed(3)})`;
-    }
-    socialFanCards.forEach((card, i) => {
-      // Center-out staggered arc that locks cleanly into a row by p=0.72
-      const dist = Math.abs(i - 2);
-      const start = 0.04 + dist * 0.09;
-      const t = smoothstep(start, start + 0.38, p);
-      if (t >= 0.999) {
-        card.style.opacity = '1';
-        card.style.transform = '';
-      } else {
-        const xStart = (i - 2) * 86;
-        const yStart = 96 + dist * 34;
-        const rotZ = (i - 2) * 6.5 * (1 - t);
-        const rotY = (i - 2) * -12 * (1 - t);
-        const sc = lerp(0.84, 1, t);
-        card.style.opacity = smoothstep(0.0, 0.55, t).toFixed(3);
-        card.style.transform = `perspective(1100px) translate3d(${lerp(xStart, 0, t).toFixed(1)}px, ${lerp(yStart, 0, t).toFixed(1)}px, 0) rotateY(${rotY.toFixed(2)}deg) rotateZ(${rotZ.toFixed(2)}deg) scale(${sc.toFixed(3)})`;
+    if (window.innerWidth > 820) {
+      const p = getPinProgress(pinHomeSocial);
+      if (sHalo) {
+        sHalo.style.transform = `scale(${lerp(0.75, 1.38, smoothstep(0, 0.85, p)).toFixed(3)})`;
+        sHalo.style.opacity = lerp(0.35, 0.95, smoothstep(0, 0.65, p)).toFixed(3);
       }
-    });
+      if (socialHeadEl) {
+        const hIn = smoothstep(0.0, 0.34, p);
+        socialHeadEl.style.opacity = lerp(0.85, 1, hIn).toFixed(3);
+        socialHeadEl.style.transform = `translate3d(0, ${lerp(34, 0, hIn).toFixed(1)}px, 0) scale(${lerp(1.13, 1, hIn).toFixed(3)})`;
+      }
+      socialFanCards.forEach((card, i) => {
+        // Center-out staggered arc that locks cleanly into a row by p=0.72
+        const dist = Math.abs(i - 2);
+        const start = 0.04 + dist * 0.09;
+        const t = smoothstep(start, start + 0.38, p);
+        if (t >= 0.999) {
+          card.style.opacity = '1';
+          card.style.transform = '';
+        } else {
+          const xStart = (i - 2) * 86;
+          const yStart = 96 + dist * 34;
+          const rotZ = (i - 2) * 6.5 * (1 - t);
+          const rotY = (i - 2) * -12 * (1 - t);
+          const sc = lerp(0.84, 1, t);
+          card.style.opacity = smoothstep(0.0, 0.55, t).toFixed(3);
+          card.style.transform = `perspective(1100px) translate3d(${lerp(xStart, 0, t).toFixed(1)}px, ${lerp(yStart, 0, t).toFixed(1)}px, 0) rotateY(${rotY.toFixed(2)}deg) rotateZ(${rotZ.toFixed(2)}deg) scale(${sc.toFixed(3)})`;
+        }
+      });
+    } else {
+      // Mobile: clear desktop fan-in transforms and run a guaranteed-visible soft rise
+      const vhM = window.innerHeight;
+      if (sHalo) {
+        sHalo.style.transform = '';
+        sHalo.style.opacity = '0.7';
+      }
+      if (socialHeadEl) {
+        socialHeadEl.style.opacity = '1';
+        socialHeadEl.style.transform = '';
+      }
+      socialFanCards.forEach((card) => {
+        const cr = card.getBoundingClientRect();
+        const t = smoothstep(0, 1, clamp01((vhM * 1.04 - cr.top) / (vhM * 0.32)));
+        card.style.opacity = lerp(0.35, 1, t).toFixed(3);
+        card.style.transform = t >= 0.99 ? '' : `translate3d(0, ${lerp(24, 0, t).toFixed(1)}px, 0)`;
+      });
+    }
   }
 
-  // --- WORKS CHAPTER 1: Pinned 3D Poster Burst Stage (framed cleanly in outer margins) ---
+  // --- WORKS CHAPTER 1: Pinned 3D Poster Burst Stage (desktop outer margins only) ---
   if (pinWorksHero) {
     const p = getPinProgress(pinWorksHero);
     const halo = pinWorksHero.querySelector('.hero-halo');
     const vw = window.innerWidth;
     const vh = window.innerHeight;
-    const outerX = Math.max(vw * 0.36, Math.min(vw * 0.43, 520));
-    const outerY = Math.min(vh * 0.22, 185);
-    const targets = [
-      { x: -outerX, y: -outerY * 0.85, r: -11 },
-      { x: outerX, y: -outerY * 0.78, r: 10 },
-      { x: -outerX * 0.96, y: outerY * 0.98, r: -7 },
-      { x: outerX * 0.96, y: outerY * 0.94, r: 8 },
-    ];
-    const spread = smoothstep(0.0, 0.82, p);
-    const fadeOut = 1 - smoothstep(0.82, 1.0, p) * 0.28;
-    burstCards.forEach((card, i) => {
-      const tgt = targets[i];
-      const tx = lerp(tgt.x * 0.86, tgt.x * 1.06, spread);
-      const ty = lerp(tgt.y * 0.72, tgt.y * 1.08, spread);
-      const rot = lerp(tgt.r * 0.65, tgt.r * 1.25, spread);
-      const sc = lerp(0.88, 1.08, spread);
-      card.style.opacity = (lerp(0.82, 1, spread) * fadeOut).toFixed(3);
-      card.style.transform = `translate3d(${tx.toFixed(1)}px, ${ty.toFixed(1)}px, 0) rotate(${rot.toFixed(2)}deg) scale(${sc.toFixed(3)})`;
-    });
-    if (worksStageCenter) {
-      worksStageCenter.style.transform = `scale(${lerp(1, 1.05, spread).toFixed(3)})`;
-    }
-    if (halo) {
-      halo.style.transform = `scale(${lerp(0.7, 1.9, p).toFixed(3)})`;
+    if (vw > 820) {
+      const outerX = Math.max(vw * 0.36, Math.min(vw * 0.43, 520));
+      const outerY = Math.min(vh * 0.22, 185);
+      const targets = [
+        { x: -outerX, y: -outerY * 0.85, r: -11 },
+        { x: outerX, y: -outerY * 0.78, r: 10 },
+        { x: -outerX * 0.96, y: outerY * 0.98, r: -7 },
+        { x: outerX * 0.96, y: outerY * 0.94, r: 8 },
+      ];
+      const spread = smoothstep(0.0, 0.82, p);
+      const fadeOut = 1 - smoothstep(0.82, 1.0, p) * 0.28;
+      burstCards.forEach((card, i) => {
+        const tgt = targets[i];
+        const tx = lerp(tgt.x * 0.86, tgt.x * 1.06, spread);
+        const ty = lerp(tgt.y * 0.72, tgt.y * 1.08, spread);
+        const rot = lerp(tgt.r * 0.65, tgt.r * 1.25, spread);
+        const sc = lerp(0.88, 1.08, spread);
+        card.style.opacity = (lerp(0.82, 1, spread) * fadeOut).toFixed(3);
+        card.style.transform = `translate3d(${tx.toFixed(1)}px, ${ty.toFixed(1)}px, 0) rotate(${rot.toFixed(2)}deg) scale(${sc.toFixed(3)})`;
+      });
+      if (worksStageCenter) {
+        worksStageCenter.style.transform = `scale(${lerp(1, 1.05, spread).toFixed(3)})`;
+      }
+      if (halo) {
+        halo.style.transform = `scale(${lerp(0.7, 1.9, p).toFixed(3)})`;
+      }
+    } else {
+      // Mobile: .burst-group is hidden; keep subtle hero lift and halo zoom
+      const hr = pinWorksHero.getBoundingClientRect();
+      const mp = clamp01(-hr.top / Math.max(1, hr.height * 0.9));
+      if (worksStageCenter) {
+        worksStageCenter.style.transform = `translate3d(0, ${lerp(0, -18, mp).toFixed(1)}px, 0)`;
+      }
+      if (halo) halo.style.transform = `scale(${lerp(0.85, 1.35, mp).toFixed(3)})`;
     }
   }
 
@@ -1071,26 +1018,47 @@ function renderScrollFrame(y) {
       const cur = Math.min(railCardsCount, Math.max(1, Math.round(p * (railCardsCount - 1)) + 1));
       railCounter.textContent = `${pad2(cur)} / ${pad2(railCardsCount)}`;
     }
+    // Mobile carousel focus pop on centered rail card
+    const railCards = railTrack.children;
+    if (window.innerWidth <= 820) {
+      const centerX = window.innerWidth * 0.5;
+      for (let i = 0; i < railCards.length; i++) {
+        const cr = railCards[i].getBoundingClientRect();
+        const cardCenter = cr.left + cr.width * 0.5;
+        const dist = Math.min(1, Math.abs(cardCenter - centerX) / (window.innerWidth * 0.65));
+        const sc = lerp(1.0, 0.91, dist);
+        railCards[i].style.transform = `scale(${sc.toFixed(3)})`;
+        railCards[i].style.opacity = lerp(1.0, 0.72, dist).toFixed(3);
+      }
+    } else {
+      for (let i = 0; i < railCards.length; i++) {
+        if (railCards[i].style.transform) railCards[i].style.transform = '';
+        if (railCards[i].style.opacity) railCards[i].style.opacity = '';
+      }
+    }
   }
 
   // --- Giant Drifting Outline Watermarks (both pages) ---
   const vh = window.innerHeight;
+  const isMobileWM = window.innerWidth <= 820;
   watermarks.forEach((wm) => {
     const section = wm.parentElement;
     const rect = section.getBoundingClientRect();
     const prog = (vh - rect.top) / (vh + rect.height);
     const clamped = Math.max(-0.2, Math.min(1.2, prog));
     const dir = Number(wm.dataset.drift) || 1;
-    const tx = -50 + (clamped - 0.5) * 58 * dir;
-    const ty = (clamped - 0.5) * 95;
-    const skew = (clamped - 0.5) * 9 * dir;
+    const tx = -50 + (clamped - 0.5) * (isMobileWM ? 26 : 58) * dir;
+    const ty = (clamped - 0.5) * (isMobileWM ? 36 : 95);
+    const skew = (clamped - 0.5) * (isMobileWM ? 4 : 9) * dir;
     wm.style.transform = `translate3d(${tx.toFixed(2)}%, ${ty.toFixed(1)}px, 0) skewX(${skew.toFixed(1)}deg)`;
   });
 }
 
 function tickScroll() {
   const targetY = window.scrollY;
-  smoothY += (targetY - smoothY) * 0.14;
+  // Touch/mobile gets snappy thumb-locked glide; desktop gets silky wheel lerp
+  const factor = window.innerWidth <= 820 ? 0.38 : 0.14;
+  smoothY += (targetY - smoothY) * factor;
   renderScrollFrame(smoothY);
   if (Math.abs(targetY - smoothY) > 0.35) {
     requestAnimationFrame(tickScroll);
@@ -1109,7 +1077,10 @@ function scheduleScrollTick() {
 }
 
 window.addEventListener('scroll', scheduleScrollTick, { passive: true });
-window.addEventListener('resize', scheduleScrollTick, { passive: true });
+window.addEventListener('resize', () => {
+  smoothY = window.scrollY;
+  renderScrollFrame(smoothY);
+}, { passive: true });
 
 // Initialize
 setupScrollObserver();
