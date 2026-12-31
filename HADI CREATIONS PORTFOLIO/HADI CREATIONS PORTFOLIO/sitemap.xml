@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url>
+    <loc>https://hadiaboobacker.com/</loc>
+    <lastmod>2026-12-31</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://hadiaboobacker.com/assets/og-cover.png</image:loc>
+      <image:title>Hadi Aboobacker — Personal Website</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://hadiaboobacker.com/works.html</loc>
+    <lastmod>2026-12-31</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://hadiaboobacker.com/assets/og-works.png</image:loc>
+      <image:title>Selected Works — Hadi Creations Archive</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://hadiaboobacker.com/assets/posts/post-01.webp</image:loc>
+      <image:title>Bekal Fort Study Tour Poster — Hadi Creations</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://hadiaboobacker.com/assets/posts/post-08.webp</image:loc>
+      <image:title>Hridayapoorvam Pothichoru Poster — Hadi Creations</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://hadiaboobacker.com/assets/posts/post-09.webp</image:loc>
+      <image:title>Jalaliyya Ratheeb Illustrated Poster — Hadi Creations</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://hadiaboobacker.com/assets/posts/post-22.webp</image:loc>
+      <image:title>Venalthumbi Kalajatha Poster — Hadi Creations</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://hadiaboobacker.com/assets/posts/post-49.webp</image:loc>
+      <image:title>Noore Hira Meelad Fest 2025 Poster — Hadi Creations</image:title>
+    </image:image>
+  </url>
+</urlset>
